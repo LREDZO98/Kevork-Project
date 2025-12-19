@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  /* Updated to a softer, more elegant glass effect */
+  .glass {
+    @apply bg-white/80 dark:bg-zinc-900/60 backdrop-blur-xl border border-white/40 dark:border-zinc-700/30 shadow-lg;
+  }
+  
+  /* Gold/Black Gradient for luxury feel */
+  .btn-primary {
+    @apply bg-zinc-900 text-white hover:bg-zinc-800 dark:bg-white dark:text-black dark:hover:bg-zinc-200 transition-all active:scale-95 shadow-md;
+  }
+}
+
+body {
+  @apply bg-zinc-50 dark:bg-black text-zinc-900 dark:text-zinc-100 transition-colors duration-500 font-serif;
+}
